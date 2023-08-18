@@ -16,7 +16,7 @@ Decisions
 Actions
 =======
 * Research about at least two coding standards.
-* came up with at least one Documentation Tool (two if possible).
+* Come up with at least one Documentation Tool (two if possible).
 
 | Action        | Allocated team member(s)  | Deadline |
 | ------------- | ------------------------- | -------- |
