@@ -1,6 +1,6 @@
 Date/Location: 18-Aug-2023, Google Meet
 
-Attendees: Faiza Benzir (FB), Nahin Alam (NA), Mehrab Karim Opee (MK), Tasin Hossain (TH), Akash Sarkar (AS)
+Attendees: Faiza Benzir (FB), Nahin Alam (NA), Mehrab Karim Opee (MKO), Tasin Hossain (TH), Akash Sarkar (AS)
 
 Start Time: 7.15pm
 
