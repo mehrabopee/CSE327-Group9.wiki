@@ -20,5 +20,5 @@ Actions
 
 | Action        | Allocated team member(s)  | Deadline |
 | ------------- | ------------------------- | -------- |
-| Research Coding Standards  | FB NA              | 22-08-23         |
-| Documentation Tool  | MKO TH AS              | 22-08-23         |
+| Research Coding Standards  | FB NA              | 28-08-23         |
+| Documentation Tool  | MKO TH AS              | 28-08-23         |
