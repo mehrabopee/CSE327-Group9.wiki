@@ -18,6 +18,7 @@ Link: [Using JSDoc](https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.youtube.com
 
 **HTML Documentation:**
 
+![image](https://github.com/mehrabopee/CSE327-Group9/assets/107565927/894557dc-0b02-47c4-b7e5-554775dc25e2)
 
 
 
