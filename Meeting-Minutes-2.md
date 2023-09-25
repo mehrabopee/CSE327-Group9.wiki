@@ -18,11 +18,11 @@ End Time: 11.20pm
 
 | Action        | Allocated team member(s)  | Deadline |
 | ------------- | ------------------------- | -------- |
-| Use case diagram  | FB NA              | 19-09-23         |
-| Use case details  | FB NA              | 19-09-23          |
-| Expanded use cases | FB NA              | 19-09-23          |
-| Sequence diagrams  | FB NA MKO TH AS             | 19-09-23          |
-| Class diagram  | MKO AS             | 19-09-23          |
+| Use case diagram  | FB NA              | 25-09-23         |
+| Use case details  | MKO AS               | 25-09-23          |
+| Expanded use cases | FB NA              | 25-09-23          |
+| Sequence diagrams  | FB NA MKO TH AS             | 25-09-23          |
+| Class diagram  |  FB NA          | 25-09-23          |
 | Create a Draft UI Design for "Create Category" Use Case  | NA             | 23-09-23          |
 | Create a Draft UI Design for "Create Product" Use Case  | FB MKO             | 23-09-23          |
 | Create a Draft UI Design for "Search Product" Use Case  | AS TH             | 23-09-23          |
