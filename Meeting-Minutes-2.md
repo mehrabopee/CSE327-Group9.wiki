@@ -23,8 +23,8 @@ End Time: 11.20pm
 | Expanded use cases | FB NA              | 25-09-23          |
 | Sequence diagrams  | FB NA MKO TH AS             | 25-09-23          |
 | Class diagram  |  FB NA          | 25-09-23          |
-| Create a Draft UI Design for "Create Category" Use Case  | NA             | 23-09-23          |
-| Create a Draft UI Design for "Create Product" Use Case  | FB MKO             | 23-09-23          |
-| Create a Draft UI Design for "Search Product" Use Case  | AS TH             | 23-09-23          |
-| Create a Draft UI Design for "Checkout" Use Case  | FB NA           | 23-09-23          |
+| Create a Draft UI Design for "Create Category" Use Case  | NA             | 25-09-23          |
+| Create a Draft UI Design for "Create Product" Use Case  | FB MKO             | 25-09-23          |
+| Create a Draft UI Design for "Search Product" Use Case  | AS TH             | 25-09-23          |
+| Create a Draft UI Design for "Checkout" Use Case  | FB NA           | 25-09-23          |
 
