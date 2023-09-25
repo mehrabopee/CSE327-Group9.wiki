@@ -59,4 +59,24 @@
 
 **Scenario:**
 
-1. Create 
+1. Create a category of products and select the products according to the designated category.
+
+**Pre-condition:**
+
+1. The product must be of the designated category.
+2. User must have suitable internet connection.
+3. User must have a device with a suitable internet connection.
+
+**Post-condition:**
+
+1. The product does not match the category.
+2. Exception: The admin is redirected to the same page.
+
+
+
+
+
+
+
+
+
