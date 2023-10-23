@@ -7,7 +7,7 @@
 **End Time: 8.30 pm**
 
 # Decisions
-* Unit testing tool "Mocha" is selected for the project.
+* Unit testing tool "Jest" is selected for the project.
 # Actions
 | Action | Allocated team member(s) | deadline |
 | :---         |     :---:      |          ---: |
